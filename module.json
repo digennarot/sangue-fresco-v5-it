@@ -3,6 +3,9 @@
   "title": "Sangue Fresco: Starter Set di Vampiri V5 (italiano)",
   "description": "<p>L'avventura introduttiva di Vampiri: la Masquerade, quinta edizione: guida alla storia, regole, sette personaggi pregenerati, vittime e Inquisitori con le loro tabelle. Per uso personale.</p>",
   "version": "1.0.0",
+  "url": "https://github.com/digennarot/sangue-fresco-v5-it",
+  "manifest": "https://raw.githubusercontent.com/digennarot/sangue-fresco-v5-it/main/module.json",
+  "download": "https://github.com/digennarot/sangue-fresco-v5-it/raw/main/sangue-fresco-v5-it-1.0.0.zip",
   "compatibility": { "minimum": "14", "verified": "14.370" },
   "relationships": {
     "systems": [

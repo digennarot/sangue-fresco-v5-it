@@ -9,7 +9,7 @@ L'avventura introduttiva di *Vampiri: la Masquerade*, quinta edizione, in italia
 
 ## Installazione
 
-Il repository è privato, quindi il modulo non si può installare incollando un indirizzo nella schermata iniziale di Foundry. Va copiato a mano.
+Il repository è privato, quindi Foundry non può scaricare il modulo dall'indirizzo del manifest: va copiato a mano. Gli indirizzi in `module.json` funzionano solo con un repository pubblico.
 
 1. Chiudi Foundry.
 2. Scarica [sangue-fresco-v5-it-1.0.0.zip](sangue-fresco-v5-it-1.0.0.zip): apri il file su GitHub e premi il pulsante di download.
