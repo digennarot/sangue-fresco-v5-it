@@ -24,12 +24,12 @@ Il repository è privato, quindi il modulo non si può installare incollando un 
 4. Controlla che il file `module.json` si trovi in `Data/modules/sangue-fresco-v5-it/module.json`.
 5. Riavvia Foundry.
 
-Non usare «Code > Download ZIP»: crea una cartella con un nome diverso, `sangue-fresco-v5-it-main`, e contiene anche file che a Foundry non servono.
+Non usare «Code > Download ZIP»: crea una cartella con un nome diverso, `sangue-fresco-v5-it-main`, che contiene anche file che a Foundry non servono.
 
 ## Importare l'avventura
 
 1. Apri un mondo che usa il sistema World of Darkness 5e, entrando come Gamemaster.
-2. Nelle impostazioni di gioco apri la gestione dei moduli, attiva «Sangue Fresco: Starter Set di Vampiri V5 (italiano)» e salva.
+2. Nelle impostazioni di gioco apri «Gestione Moduli», attiva «Sangue Fresco: Starter Set di Vampiri V5 (italiano)» e salva.
 3. Nella barra laterale apri «Pacchetti Compendio», poi «Sangue Fresco».
 4. Apri l'avventura e premi «Importa Avventura».
 
