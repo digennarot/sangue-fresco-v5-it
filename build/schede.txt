@@ -1,0 +1,561 @@
+
+
+##### Alex [vampire] 
+
+Discendi da due generazioni di immigrati, persone che hanno lavorato duro e si sono sacrificate affinché tu potessi realizzare il Sogno Americano. Fin dall’infanzia hai seguito la loro visione e il loro sogno, andando al college, laureandoti magna cum laude e conseguendo il tuo Master in Business e Management. La tua carriera è decollata mentre eri al college e non hai mai guardato indietro, accumulando l’ammirazione e l’invidia dei tuoi pari e dei tuoi superiori. Ti aspettano grandi cose.
+In che modo la tua esperienza ti ha definito?
+- «Arriverò ai vertici, perché è quello il mio posto.»
+- «Più in alto salgo, più posso aiutare chi sta in fondo.»
+
+[H3] È andato tutto storto
+Poi, un giorno, i tuoi conti bancari sono stati congelati. Tutti i tuoi asset spariti. Quelli che prima erano i tuoi pari e i tuoi superiori ti ignoravano, come se tutti conoscessero un segreto oscuro che tu ignoravi. La vita come la conoscevi essenzialmente non esisteva più. In piedi sul davanzale di una finestra stavi per farla finita, ma una telefonata ti fece cambiare idea. Un’offerta a cui non potevi resistere. Entrasti nella stanza d’albergo appena consapevole delle tue azioni. Poi tutto cambiò.
+Come hai reagito a questa rivelazione?
+- «Mi hanno mostrato quanto poco contavo. Capisco. Ora è il mio momento di diventare davvero grande.»
+- «Pensavano che fossi al capolinea. Che idiozia. Avrò la mia vendetta.»
+ * power: Comando mod  liv 1 costo 0
+ * power: Annebbiare la Mente mod  liv 2 costo 0
+ * power: Soggezione mod  liv 1 costo 0
+ * customRoll: Convincere mod 1 liv  costo 
+ * customRoll: Intuito mod 1 liv  costo 
+ * customRoll: Intimidire mod 0 liv  costo 
+ * customRoll: Investigare mod 0 liv  costo 
+ * customRoll: Attacco (pistola, +2 danni) mod 0 liv  costo 
+ * customRoll: Morso mod 0 liv  costo 
+ * customRoll: Caccia Veloce mod -2 liv  costo 
+ * clan: Ventrue mod  liv  costo 
+
+##### Blake [vampire] 
+
+Fin dall’infanzia la tua ossessione è stata svelare i segreti di tutti. Non sopportavi le bugie, a meno che non fossero le tue. Entrare nel giornalismo fu semplicemente un passo naturale. Eccellevi nelle interviste a soggetti ostili. Ti guadagnavi la loro fiducia facilmente ed erano più che disposti ad accoglierti nelle loro vite. Il tuo registratore catturava i momenti più intimi di politici, atleti e piccole celebrità. Alcuni mesi fa, però, qualcosa è cambiato. Improvvisamente, il tuo direttore ha cominciato a mandarti esclusivamente a intervistare artisti. In particolare, artisti che esponevano i loro lavori in una specifica galleria: la Black Rose Gallery.
+In che modo la tua esperienza ti ha definito?
+- «La verità è la verità e la porterò alla luce ovunque io vada.»
+- «Devo ritornare in serie A. Il mondo dell’arte è troppo piccolo per me.»
+
+[H3] È andato tutto storto
+Finalmente dovevi incontrare la proprietà della Black Rose Gallery. La convocazione era per la tarda serata, vicino a mezzanotte. Sapevi già che si trattasse di una persona eccentrica e schiva, ma questo livello di segretezza per te era nuovo. La prima sorpresa fu al tuo arrivo. La galleria, quel posto familiare, semplicemente non era lì. Invece, ad aspettarti c’era un magazzino abbandonato. La seconda sorpresa fu più affilata, dolorosa e ti costò la vita.
+Come hai reagito a questa rivelazione?
+- «Troverò chi mi ha fatto questo e avremo una lunga conversazione.»
+- «Non sono più come prima e il mio mondo ora è diventato più grande che mai. Più segreti da scoprire, più bugie da smascherare.»
+ * power: Soggezione mod  liv 1 costo 0
+ * power: Spaventare mod  liv 2 costo 0
+ * power: Sensi Amplificati mod  liv 1 costo 0
+ * customRoll: Convincere mod 2 liv  costo 
+ * customRoll: Investigare mod 0 liv  costo 
+ * customRoll: Intimidire mod 2 liv  costo 
+ * customRoll: Attacco (pistola, +2 danni) mod 0 liv  costo 
+ * customRoll: Intuito mod 0 liv  costo 
+ * customRoll: Morso mod 0 liv  costo 
+ * customRoll: Caccia Veloce mod 3 liv  costo 
+ * clan: Toreador mod  liv  costo 
+
+##### Jay [vampire] 
+
+Nessuno ti ha mai battuto in migliaia di battaglie. Hai vinto ogni guerra, mentre la tua bacheca si riempiva di trofei, e notte dopo notte sconfiggevi i tuoi rivali in combattimenti digitali per gloria e denaro. La vita da gamer professionista era interessante, ma lo divenne meno dopo aver compiuto trent’anni. Cominciasti a perdere i tuoi leggendari riflessi e dei quindicenni ti batterono durante i campionati nazionali. Il solo modo per evolvere fu sedersi al tavolo degli adulti: il poker online. Ti ci volle un po’ per capire tutte le sottigliezze del gioco, ma grazie alla tua persistenza riuscisti a farti un nome. Non è mai stata una questione di denaro. Il vero problema era trovare degli avversari che non ti annoiassero a morte con le loro mediocri capacità.
+In che modo la tua esperienza ti ha definito?
+- «Questa è la mia strada. Diventerò migliore di chiunque abbia mai giocato a questo gioco e nessuno si accorgerà di me.»
+- «Il mondo è troppo piccolo per me. Presto mi reinventerò e mostrerò a tutti il significato della vera grandezza.»
+
+[H3] È andato tutto storto
+Dopo una partita particolarmente difficile, ricevesti un invito a un incontro di poker. Uno vero. Offline. Quella prospettiva, condividere il tuo spazio con altre persone, non ti eccitava molto, ma per quanto pagava ne valeva la pena. Solo qualche partita a questo livello e avresti potuto comprarti la tua isola privata e andare in pensione. La partita fu strana. L’ospite non si toglieva mai gli occhiali a specchio e il cappellino e gli altri invitati… semplicemente non arrivarono mai. Dopo aver vinto qualche mano, stavi per farti prendere dall’arroganza. Allora l’ospite fece una puntata che non potevi eguagliare. Quello che seguì fu sanguinolento, confuso e doloroso.
+Come hai reagito a questa rivelazione?
+- «Ho vinto la partita. Non si discute. Dove sono i miei soldi?»
+- «Sono una persona nuova. Ho un’altra volta la possibilità di evolvere. Chi diventerò?»
+ * power: Sensi Amplificati mod  liv 1 costo 0
+ * power: Percepire l’Invisibile mod  liv 2 costo 0
+ * power: Annebbiare la Mente mod  liv 1 costo 0
+ * customRoll: Investigare mod 2 liv  costo 
+ * customRoll: Intuito mod 3 liv  costo 
+ * customRoll: Attacco (pistola, +2 danni) mod 0 liv  costo 
+ * customRoll: Intimidire mod 0 liv  costo 
+ * customRoll: Scassinare mod 0 liv  costo 
+ * customRoll: Convincere mod 0 liv  costo 
+ * customRoll: Movimento Silenzioso mod 0 liv  costo 
+ * customRoll: Morso mod 0 liv  costo 
+ * customRoll: Caccia Veloce mod 1 liv  costo 
+ * clan: Malkavian mod  liv  costo 
+
+##### Marsh [vampire] 
+
+Crescendo nei bassifondi l’unica scelta è combattere o morire. Le arti marziali ti salvarono la vita e ti diedero uno scopo. Presto cominciasti con le competizioni, con i combattimenti in gabbia, sconfiggendo avversario dopo avversario. Non era abbastanza. Una singola offerta sospetta cambiò tutto. Avresti potuto ottenere la vita che volevi, ma il prezzo era alto. Lavorare come tirapiedi era dura. Picchiare gente indifesa per riscuotere il denaro della protezione straziava la tua anima, un brandello alla volta. Ma tu resistevi. Questa era la strada che avevi scelto e non la rinnegavi.
+In che modo la tua esperienza ti ha definito?
+- «Mi spiace per le vittime, ma se non ci fossi io lo farebbe qualcun altro.»
+- «È solo una cosa temporanea. Appena racimolo il denaro che mi serve smetto.»
+
+[H3] È andato tutto storto
+C’era qualcosa che non andava in questo lavoro. Il bersaglio non era il solito proprietario di locale o maniaco del gioco d’azzardo. Avevi dovuto seguire le tracce della tua preda attraverso tendopoli e fogne. Fu solo al momento di metterla con le spalle al muro che ti rendesti conto di essere tu l’obiettivo della caccia. Prima che il tuo cuore smettesse di battere, una voce cavernosa ti sussurrò all’orecchio: «Questa per te è una seconda possibilità. Non sprecarla.»
+Come hai reagito a questa rivelazione?
+- «Ora lo so, tutta la mia vita è stata quella di un mostro. Così sia.»
+- «Posso cambiare. Posso fare la differenza, anche se dalle tenebre.»
+ * power: Manto d’Ombre mod  liv 1 costo 0
+ * power: Passaggio Inosservato mod  liv 2 costo 1
+ * power: Corpo Micidiale mod  liv 1 costo 0
+ * customRoll: Attacco (a mani nude) mod 0 liv  costo 
+ * customRoll: Attacco (pistola, +2 danni) mod 0 liv  costo 
+ * customRoll: Morso mod 0 liv  costo 
+ * customRoll: Intimidire mod 1 liv  costo 
+ * customRoll: Investigare mod -1 liv  costo 
+ * customRoll: Scassinare mod 0 liv  costo 
+ * customRoll: Movimento Silenzioso mod 0 liv  costo 
+ * customRoll: Intuito mod -1 liv  costo 
+ * customRoll: Caccia Veloce mod -3 liv  costo 
+ * customRoll: Restare nascosto (contro Auspex) mod 2 liv  costo 
+ * clan: Nosferatu mod  liv  costo 
+
+##### Rain [vampire] 
+
+Hai passato tutta la vita entrando e uscendo dagli orfanatrofi. Nessuna famiglia riusciva a capire il motivo del tuo comportamento e nemmeno tu. Fin dalla nascita la tua natura è sempre stata selvaggia, punto e basta. Nel cortile della scuola finivi sempre in qualche scazzottata e poi sparivi per giorni nei boschi. Dopo che il sistema dei servizi sociali fallì nell’aiutarti, trovasti una nuova casa presso il circuito carcerario. Passavi più tempo dentro che fuori e, dopo un po’, capisti di non comprendere il mondo. Forse il tuo posto era in gabbia, dopo tutto.
+In che modo la tua esperienza ti ha definito?
+- «Ho un debito con la società e con chi mi circonda.»
+- «Imparando a conoscere gli altri, posso capire cosa mi separa da loro.»
+
+[H3] È andato tutto storto
+Di nuovo in libertà, ti ritrovasti a girare per strada con un misto di ansia e disperazione. Ora dovevi cercarti un lavoro, un posto dove stare, un modo per vivere, pagare le bollette, farti degli amici, persone di cui prenderti cura… Era troppo. Ti addentrasti nei boschi con l’idea di non tornare indietro. Dopo qualche settimana di vita isolata cominciasti ad avere la sensazione che qualcosa ti stesse osservando. Notte dopo notte, una bestia che neanche riuscivi a vedere ti dava la caccia. Finché non ti prese. Abbracciasti la morte con un entusiasmo che non sapevi di possedere.
+Come hai reagito a questa rivelazione?
+- «Sono una persona nuova, il mondo si apre di fronte a me. Non mi servono catene, non mi serve controllo. La libertà ora ha senso.»
+- «Ho subito la trasformazione e la privazione di libertà, posso solo sottomettermi alla mia nuova condizione notte dopo notte.»
+ * power: Occhi della Bestia mod  liv 1 costo 0
+ * power: Armi Ferine mod  liv 2 costo 1
+ * power: Percepire la Bestia mod  liv 1 costo 0
+ * customRoll: Scassinare mod 3 liv  costo 
+ * customRoll: Attacco (a mani nude) mod 0 liv  costo 
+ * customRoll: Attacco (pistola, +2 danni) mod 0 liv  costo 
+ * customRoll: Morso mod 0 liv  costo 
+ * customRoll: Movimento Silenzioso mod 1 liv  costo 
+ * customRoll: Intimidire mod 0 liv  costo 
+ * customRoll: Caccia Veloce mod 0 liv  costo 
+ * clan: Gangrel mod  liv  costo 
+
+##### Sam [vampire] 
+
+Alcuni si arruolano perché vogliono servire il proprio paese, altri per le prospettive di carriera. Tu hai sempre fatto eccezione. Senza soldi per l’Università, ma con troppa curiosità per accontentarti di qualunque altra cosa, entrasti nell’esercito. Per te la guerra non era un’occasione per compiere atti di eroismo. La battaglia era solo un mezzo per raggiungere un fine. Accesso a biblioteche e musei per seguire le tracce delle origini umane, ecco cosa importava. Ti congedarono dopo due periodi di ferma e ti ritrovasti a casa, lontano dal tesoro di informazioni che avevi a disposizione oltre mare. Provavi smarrimento. Confusione. La tua sete di conoscenza rimaneva inappagata.
+In che modo la tua esperienza ti ha definito?
+- «Tornerò là. Devo imparare il più possibile prima che distruggano tutto.»
+- «Si può fare un sacco di ricerca anche qui ed è molto più sicuro.»
+
+[H3] È andato tutto storto
+Una strana e-mail, che ti offriva dei vecchi manoscritti recuperati da un’antica biblioteca, fu come un raggio di speranza. L’occasione era troppo ghiotta per non indagare. Ti venne dato appuntamento in una vecchia libreria aperta fino a tardi. Dei manoscritti non c’era traccia, invece trovasti delle fotografie del periodo in cui eri in missione. Tu in uniforme. La tua squadra. I ricordi. Tutto disposto in fila perché potessi vedere, come un museo della tua vita. Per una volta, il soggetto di studio eri tu e non il contrario.
+Come hai reagito a questa rivelazione?
+- «Qualcuno sa tutto di me e ha un piano che mi riguarda. Devo trovarlo e scoprire il mio destino.»
+- «Ora sono una persona differente. La conoscenza che ho sempre cercato scorre nel mio Sangue. È ora che cominci a imparare.»
+ * power: Sensi Amplificati mod  liv 1 costo 0
+ * power: Vitae Corrosiva mod  liv 1 costo 1
+ * power: Comando mod  liv 1 costo 0
+ * customRoll: Investigare mod 1 liv  costo 
+ * customRoll: Intuito mod 0 liv  costo 
+ * customRoll: Convincere mod 0 liv  costo 
+ * customRoll: Attacco (a mani nude) mod 0 liv  costo 
+ * customRoll: Attacco (pistola, +2 danni) mod -1 liv  costo 
+ * customRoll: Morso mod 0 liv  costo 
+ * customRoll: Intimidire mod 0 liv  costo 
+ * customRoll: Caccia Veloce mod 3 liv  costo 
+ * clan: Tremere mod  liv  costo 
+
+##### Terry [vampire] 
+
+Hai passato l’infanzia in povertà. Hai fatto solo scelte sbagliate, frequentando la peggior gente possibile. Il risultato fu la galera. Ti venne inflitta una pena leggera perché tuo cugino si prese la colpa. Ora lavori per far crescere la tua comunità e migliorare il tuo quartiere, cercando di essere degno/a del suo sacrificio.
+In che modo la tua esperienza ti ha definito?
+- «Aiutando chi mi sta attorno rendo il mondo un posto migliore.»
+- «Migliorando il mondo che mi circonda, le persone diventeranno naturalmente migliori.»
+
+[H3] È andato tutto storto
+Uno strano volto cominciò a spuntare fuori ogni volta che tenevi un comizio, poi durante i raduni e le manifestazioni. Questo individuo sconosciuto iniziò a ossessionarti. Era una mosca bianca, chiaramente fuori posto, eppure divenne onnipresente. La paranoia sconfisse la curiosità, spingendoti a mettere da parte la cautela. Lo affrontasti con conseguenze più gravi di quanto ti potessi aspettare. Nei tuoi ultimi momenti, ti accorgesti di aver commesso un errore fatale.
+Come hai reagito a questa rivelazione?
+- «Posso ancora lavorare per la mia comunità, anche se dalle ombre.»
+- «Anche tra i mostri ci sono le ineguaglianze. Combatterò per la giustizia tra i miei simili.»
+ * power: Salto Sovraumano mod  liv 1 costo 0
+ * power: Prodezza mod  liv 2 costo 1
+ * power: Soggezione mod  liv 1 costo 0
+ * customRoll: Attacco (a mani nude) mod 0 liv  costo 
+ * customRoll: Attacco (pistola, +2 danni) mod 0 liv  costo 
+ * customRoll: Morso mod 0 liv  costo 
+ * customRoll: Convincere mod 2 liv  costo 
+ * customRoll: Intimidire mod 0 liv  costo 
+ * customRoll: Intuito mod 0 liv  costo 
+ * customRoll: Scassinare mod 0 liv  costo 
+ * customRoll: Investigare mod 0 liv  costo 
+ * customRoll: Movimento Silenzioso mod 0 liv  costo 
+ * customRoll: Caccia Veloce mod 0 liv  costo 
+ * clan: Brujah mod  liv  costo 
+
+##### Markus Dean [spc] Capo degli Anarchici
+
+Leader della fazione Anarchica. Uomo molto alto e dal fisico imponente, in un completo moderno di buona sartoria.
+- Markus è il leader della fazione Anarchica dei Fratelli.
+- Stava perlustrando la zona perché sospettava che la Seconda Inquisizione vi stesse operando.
+- È solidale con i personaggi e vuole genuinamente aiutarli.
+- Gli Anarchici locali lo stimano.
+- Segreto: Markus ha forti convinzioni e può essere manipolato da qualcuno che sa come sfruttarle.
+- La Camarilla locale è consapevole che si tratti di un rivale pericoloso.
+
+
+##### Jackie [spc] Anarchici
+
+Alleata di Markus. Si sposta in una limousine nera guidata da un dipendente mortale.
+- Jackie è un’importante esponente della locale fazione Anarchica.
+- È disposta a cooperare con i personaggi solo per fare un favore a Markus.
+- Se possibile cerca di fare in modo che le debbano un favore, per poterli controllare.
+- Gli Anarchici locali temono il suo modo di fare manipolatorio.
+- La Camarilla locale crede che potrebbe passare dalla loro parte.
+- Segreto: Jackie si sta prendendo gioco della Camarilla locale e non ha intenzione di unirsi a loro.
+
+
+##### Sage [spc] Anarchici, Broken Wheel
+
+Una bruna dall’aria seria, in jeans e gilet di pelle.
+- Sage è un membro in ascesa della fazione Anarchica, ma è anche una vera credente.
+- Sente una certa affinità con i personaggi. Parteggia sempre per chi è svantaggiato.
+- Vuole che si uniscano al «Movimento», ma permette loro di decidere da soli.
+- Gli Anarchici locali pensano che sia un po’ una testa calda e temono che diventi una mina vagante.
+- La Camarilla locale la usa come esempio dell’ingenuità della fazione Anarchica.
+- Segreto: Sage si vergogna delle sue origini nel ceto medio suburbano.
+
+
+##### Parker [spc] Guardia riluttante
+
+In quanto ex-carcerato, Parker ha fatto fatica a trovare un lavoro regolare e questa è la sua prima notte di guardia al ristorante. Quelli che lo hanno assunto avevano una voce strana ma la paga era buona, con anche un piccolo bonus anticipato. Riserva di Dadi: 4
+
+
+##### Ray [spc] Portiere del Cicero
+
+Ray, il portiere, fa del suo meglio per ignorare i personaggi a meno che non sia estremamente chiaro che si stanno intrufolando e hanno cattive intenzioni, o se interagiscono con lui. Se lo fanno, Ray fa qualche osservazione sgarbata su tutti i personaggi che non stanno usando il Rossore della Vita («Mio Dio, hai un aspetto terribile, sei malato?»). Questo vale ancora di più per Marsh.
+Ray fa capire che, se i personaggi sono interessati, può fornire «tutto quello di cui hanno bisogno». Può essere corrotto, Intimidito o Convinto a offrire ai personaggi droga, armi illegali, accesso a beni rubati e anche un passe-partout di tutte le stanze. I personaggi hanno la possibilità di fare pratica sul portiere con le loro azioni e Discipline. Seguono alcuni esempi:
+- Alex, Blake, Sam o Terry possono affascinare Ray. La sua ambigua moralità lo rende un facile bersaglio (Difficoltà 3). Aiutarsi con Soggezione rende l’impresa ancora più semplice.
+- Blake, Rain o Terry potrebbero intimidirlo (Difficoltà 3), con mezzi naturali o soprannaturali (Spaventare, Occhi della Bestia), in modo che li lasci entrare senza chiamare la polizia.
+- Alex o Sam potrebbero usare il potere Comando (Difficoltà 4) per farsi dare un passe-partout, lasciarli passare o qualunque altro ordine di questo tipo. Dopo potrebbero voler utilizzare Annebbiare la Mente (voce successiva).
+- Alex o Jay possono usare Annebbiare la Mente (Difficoltà 4) e dirgli di dimenticare di averli incontrati dopo che sono passati o che gli è stato Comandato di consegnare la chiave.
+- Jay, Marsh e Terry possono Muoversi Silenziosamente oltre Ray con scarsa difficoltà (3). Marsh può usare il suo Passaggio Inosservato per superare Ray senza tirare e anche per rubare nel frattempo qualcosa di valore dal suo tavolo (come il passe-partout menzionato in precedenza). Ray è talmente distratto che questo non richiede a Marsh nemmeno un tiro.
+Se dovessero uccidere Ray, i colpevoli guadagnano un’altra Macchia. Come prima, per ora basta prenderne nota. Le Macchie saranno spiegate presto.
+
+
+##### Allison [spc] Ghoul della Camarilla, Armitage Hotel
+
+Un’alta donna asiatica in completo blu e bianco, con gioielli coordinati.
+Allison è un ghoul. Sam, Jay o Blake potrebbero cogliere un indizio di questo dal fatto che ha un odore simile a quello del barista del Broken Wheel. Conduce i personaggi a un ascensore riservato, dicendo di essere stata inviata dal «tuo progenitore». Ormai i personaggi ne sanno abbastanza da capire che fare del male a Allison non è una buona idea. Dovrebbero avere l’impressione di essere perennemente osservati e dei personaggi attenti possono notare telecamere di sicurezza nascoste distribuite per tutto l’edificio.
+Allison accede all’ascensore riservato con una speciale chiave elettronica e lo usa per arrivare direttamente al bar sul tetto. Parla un po’ del più e del meno, ma non può rivelare molto. Lavora per il sire e ovviamente ne è innamorata, ma per il resto non dice niente di utile.
+
+
+##### Dee [spc] Il Cicero
+
+Risonanza: Collerica
+La stanza è ordinata e anonima, quasi come se non ci vivesse nessuno. Ma una valigia aperta piena di pistole richiama immediatamente la vostra attenzione. Una figura emerge dal bagno, con in mano un fucile a pompa. Dee indossa un accappatoio colorato e sembra determinata a farvi rimpiangere di essere entrati nella sua stanza. Dee non insegue i personaggi se scappano, ma neanche concede terreno. È convinta che siano rapinatori.
+Attacco 6
+Shotgun: +4 Danno
+«Vi siete infilati nella stanza sbagliata, stronzi.»
+ * weapon: Shotgun mod  liv  costo 
+
+##### Ricky [spc] Il Cicero
+
+Risonanza: Sanguigna
+La stanza odora di sesso e vecchio lubrificante. Steso sul materasso c’è un uomo che non andrà da nessuna parte. Accanto a lui sono appoggiati degli antidolorifici e mezza bottiglia di bourbon.
+Perquisire la stanza – Investigare, Difficoltà 2
+Bottiglie vuote e confezioni di pasticche. Una foto incorniciata: quattro bambini e i loro genitori, di fronte a pareti di roccia rossa. I volti dei genitori sono stati sbarrati con un pennarello nero. Bere il sangue di Ricky provoca una scarica di alcool e droghe. I tiri basati su Destrezza e Intelligenzaperdono 1 dado per il resto della notte.
+
+
+##### Natalie [spc] Il Cicero
+
+Risonanza: Melanconica
+Dorme un sonno agitato. Due sacchi della spazzatura accanto alla porta contengono quelli che sembrano beni rubati, tra cui una dozzina di portafogli.
+Perquisire la stanza – Investigare, Difficoltà 2
+Indossa una fede nuziale antica. Nella sua borsetta ci sono altri gioielli e cinquemila dollari. Se svegliata, Natalie presume che i personaggi siano qui per recuperare il suo bottino e reagisce. Riserva di dadi: 4
+
+
+##### Charlie [spc] Il Cicero
+
+Risonanza: Sanguigna
+È completamente sveglio e scrive febbrilmente nel suo libretto nero. Per questo non si è accorto che stavate scassinando la serratura. Vi guarda dal suo dolcevita nero. È sorpreso, ma non necessariamente spaventato.
+Nutrirsi – Convincere o Intimidire, Difficoltà 3
+Charlie vi lascia bere il suo sangue, purché ascoltiate il suo capolavoro poetico (indizio: non è per niente un capolavoro).
+
+
+##### Angelique [spc] Il Cicero
+
+Risonanza: Melanconica
+È una donna estremamente magra, addormentata sul proprio bucato, con il copione di un film pieno di sottolineature in grembo. Sparsi per la stanza si trovano libri su tecniche di recitazione e riviste di gossip sulle celebrità.
+Perquisire la stanza – Investigare, Difficoltà 2
+Una bottiglia di vino di plastica e mezzo pacchetto di sigarette. Niente cibo da nessuna parte e niente denaro nella sua borsetta. Angelique non mangia da diversi giorni ed è anemica. Con lei i personaggi possono placare solo 1 punto Fame senza rischiare di ucciderla.
+
+
+##### Harry [spc] Il Cicero
+
+Risonanza: Melanconica
+Le pareti sono coperte da poster dei blockbuster del passato. I gioielli di valore e il pigiama sembrano fuori posto. Sul pavimento, accanto a un liquore costoso si trova la più economica delle pizze.
+Chi è? – Investigare, Difficoltà 2
+Lo avete visto nei notiziari. Produceva slasher a basso costo finché le sue appropriazioni indebite non hanno messo fine alla sua carriera. Harry ha preso dei sonniferi. Il suo sangue ha un effetto stordente. I tiri basati sulla Destrezza perdono 1 dado per il resto della notte.
+
+
+##### Annie [spc] Il Cicero
+
+Risonanza: Flemmatica
+Questa stanza è piena di fotografie, ritagli di giornale e schemi. Puntine con dei fili colorati collegano tutto. Nessun letto. È in un sacco a pelo e sta facendo dei brutti sogni.
+Perquisire la stanza – Investigare, Difficoltà 2
+Sotto al sacco a pelo si trova una cartelletta contenente documentazione che potenzialmente potrebbe provare l’esistenza dei Fratelli. Ha scoperto qualcosa, ma chi le crederebbe?
+
+
+##### Dennis [spc] Il Cicero
+
+Risonanza: Sanguigna
+Su un tavolino sono appoggiati una sfera di cristallo, delle decorazioni e un costume colorato. Lui è in piedi, che vi guarda senza davvero vedervi. I suoi farfugliamenti sembrano indicare una lotta con qualcosa che non è davvero lì.
+Perquisire la stanza – Investigare, Difficoltà 2
+Degli avanzi di droga indicano che è in un trip ispirato dalle sue inclinazioni spiritualiste. Detto questo, è possibile che stia davvero vedendo dei fantasmi. Il sangue di Dennis è saturo di allucinogeni. I tiri di Destrezza e Prontezza perdono 1 dado per il resto della notte.
+
+
+##### Greta [spc] Il Cicero
+
+Risonanza: Collerica
+La stanza non è stata toccata, come se qui non ci fosse nessuno da tempo. Sul letto, una donna dorme con le braccia incrociate sul petto. È completamente vestita e indossa una maschera da carnevale.
+Perquisire la stanza – Investigare, Difficoltà 2
+La vasca da bagno è piena di acqua e ghiaccio. C’è il disegno di un personaggio dei cartoni e una macchina per tatuaggi. Se svegliata, Greta parla solo in norvegese e urla finché non arriva qualcuno ad aiutarla.
+
+
+##### James [spc] Il Cicero
+
+Risonanza: Melanconica
+I bordi appuntiti del mobilio sono tutti coperti di nastro e gommapiuma. Il vecchio si è addormentato su una sedia rivolta contro il muro. La sua pelle è come pergamena e i suoi muscoli pendono flaccidi dalle ossa.
+Perquisire la stanza – Investigare, Difficoltà 2
+La valigetta vicino al letto è piena di trofei e vecchie fotografie. In gioventù, James era un lanciatore di giavellotto di classe mondiale. Il bastone bianco appoggiato sulle sue gambe rivela la sua cecità.
+
+
+##### Marion [spc] Violet Club
+
+Risonanza: Flemmatica
+Androgina e fiera di esserlo. Il Club Violet è il feudo personale di Marion. Conosce chiunque valga la pena conoscere e ha legami profondi con le varie sottoculture di Los Angeles.
+Iniziare una conversazione – Convincere, Difficoltà 2
+Marion è piuttosto interessata ai personaggi, perché sembrano nuovi alla scena. Cerca attivamente di impressionare la coterie, sfoggiando i suoi legami con l’ambiente underground.
+Nutrirsi – Convincere, Difficoltà 2
+
+
+##### Thomas Law [spc] Violet Club
+
+Risonanza: Flemmatica
+Un uomo alto e snello con un pizzetto curato e capelli neri che gli cadono lungo la schiena. È un eccellente ballerino. Più o meno ogni ora si prende una pausa per usare la sigaretta elettronica e bere club soda con lime.
+Sfida di Ballo! – Destrezza + Atletica, Difficoltà 2
+Thomas Law ha vissuto a Los Angeles tutta la vita. È una miniera di informazioni locali. È completamente sobrio, ma euforico per il ballo e disposto a provare nuove esperienze.
+Nutrirsi – Convincere, Difficoltà 2
+
+
+##### Monica [spc] Violet Club
+
+Risonanza: Sanguigna
+Top rosa, gonna bianca e scarpe da ginnastica dorate. Monica è decisamente nel locale sbagliato. Si sta guardando attorno, stupita e confusa. È contenta di parlare con qualcuno che non sia vestito di nero.
+Iniziare una conversazione – Convincere, Difficoltà 2
+La sua compagna di stanza le ha detto che qui stasera c’era una festa. È nuova in città e ha pensato che avrebbe potuto divertirsi un po’. Si sente persa e delusa e vuole solo farsi qualche amico.
+Nutrirsi – Convincere, Difficoltà 2
+
+
+##### Marcus [spc] Violet Club
+
+Risonanza: Collerica
+«Ho la bianca, la marrone e la blu. Tutto quello che vi serve.» Parla velocemente, pensa velocemente e diventa presto il vostro migliore amico, purché vogliate comprare la sua merce.
+Iniziare una conversazione – Convincere, Difficoltà 2
+Vi porta a una cabina del bagno, dove mostra la sua mercanzia. Pillole, erba, coca… il campionario. Tutto quello che potete immaginare e a prezzi modici.
+Nutrirsi – Convincere, Difficoltà 2
+
+
+##### Lily [spc] Violet Club
+
+Risonanza: Flemmatica
+Si muove con la grazia di una piuma e la forza di un leone. C’è una folla che la guarda, rapita.
+Sfida di Ballo! – Destrezza + Atletica, Difficoltà 3
+È al settimo cielo. Finalmente qualcuno vicino al suo livello. Si ferma e vi offre da bere. Lily è una ballerina classica e al momento è in tour con una compagnia importante, ma ama ogni stile di danza.
+Nutrirsi – Convincere, Difficoltà 2
+
+
+##### Chad [spc] Violet Club
+
+Risonanza: Collerica
+Il blazer dell’università lo fa risaltare da un chilometro. Il fatto che stia registrando tutto con il suo telefono rende la cosa ancora peggiore. È chiaro che questo tizio non piace a nessuno.
+Dirgli di smetterla di registrare – Intimidire, Difficoltà 2
+Chad abbassa la telecamera e confessa. Sta seguendo una ragazza che conosce e la sta registrando come parte di uno scherzo di cattivo gusto. Promette di smetterla, ma sospettate che sia un bugiardo e uno stalker.
+Nutrirsi – Intimidire, Difficoltà 2
+
+
+##### Magenta [spc] Violet Club
+
+Risonanza: Flemmatica
+Il divano è il suo trono. La regina del Violet Club riceve chi è disposto a renderle omaggio prima di scendere sulla pista da ballo.
+Richiedere un’udienza con la regina – Convincere, Difficoltà 3
+Magenta parla dei vecchi tempi con nostalgia e dignità. Per lei non siete particolarmente interessanti, ma vuole che comprendiate il suo stile di vita. Pensa di conoscere la notte e lascia intendere di aver incontrato e amato dei mostri in precedenza.
+Nutrirsi – Convincere, Difficoltà 2
+
+
+##### Barry [spc] Violet Club
+
+Risonanza: Melanconica
+Le sue scarpe, il suo orologio e il suo telefono fanno capire che è un po’ fuori posto. Anche se conosce qualche passo, deve fermarsi a prendere fiato ogni cinque minuti.
+Iniziare una conversazione – Convincere, Difficoltà 1
+Divorziato da poco, Barry sta cercando di riconnettersi con la scena della sua gioventù. Dice che un tempo era uno dei volti più riconoscibili della comunità goth. Voi vedete un papà in maglietta nera, che cerca disperatamente di inserirsi.
+Nutrirsi – Convincere, Difficoltà 2
+
+
+##### Frankie [spc] Violet Club
+
+Risonanza: Melanconica
+Tiene lo sguardo fisso sul suo bourbon, tremando. Qui è fuori posto, ma non le interessa. È chiaramente in stato di shock.
+Iniziare una conversazione – Convincere, Difficoltà 3
+Frankie è una tassista. Questa sera un ciclista le ha tagliato la strada. Non è riuscita a fermarsi in tempo. Qualcuno è all’ospedale e lei crede che sia colpa sua. Non riesce a smettere di vedere il volto della vittima, che scivola lentamente lungo il parabrezza.
+Nutrirsi – Convincere, Difficoltà 2
+
+
+##### Andrés [spc] Violet Club
+
+Risonanza: Sanguigna
+Il suo eyeliner non è giusto, i vestiti non gli calzano davvero e i suoi anfibi sono troppo nuovi. Si muove impacciato, guardando tutti senza rivolgere la parola a nessuno. Se i personaggi lo approcciano, racconta una serie di gradevoli bugie. Andrés è qui in cerca di vampiri, ma neanche lui sa se è qui per cacciarli… o unirsi a loro. Trattare con Andrés può prendere pieghe differenti. Usare Difficoltà 3 per la maggior parte dei tiri. In caso di Conflitto, tira 4 dadi.
+
+
+##### Red [spc] Le Strade
+
+Risonanza: Collerica
+Indossando i colori di una gang locale, comincia a fare la parte del buon samaritano. Le sue parole però si trasformano presto in minacce. Vuole i vostri portafogli e telefoni e ha una pistola. Red può essere Intimidito (Difficoltà 4), ma fallire nel tentativo o non fare come chiede provoca una violenta reazione e alla fine una sparatoria. Può chiamare rinforzi (altri membri della gang, con i suoi stessi punteggi).
+Attacco 6
+Pistola: +2 Danno
+«Questo non è il vostro quartiere.»
+ * weapon: Pistola mod  liv  costo 
+
+##### Helen [spc] Le Strade
+
+Risonanza: Melanconica
+Ancora completamente truccata, questo mimo trascina i piedi per la strada, contando i suoi magri guadagni.
+Iniziare una conversazione – Convincere, Difficoltà 2
+Helen sogna di scappare con il circo, unirsi a uno spettacolo itinerante o comunque partire e non tornare più, ma ha troppa paura per fare il primo passo. I suoi anziani genitori contano su di lei e non può lasciarli.
+Nutrirsi – Intimidire, Difficoltà 2
+
+
+##### Matt [spc] Le Strade
+
+Risonanza: Collerica
+Un uomo in gigantesco costume da pollo che urla in tedesco al telefono attira la vostra attenzione. È ovviamente arrabbiato e deluso, e non potrebbe essere più fuori posto.
+Iniziare una conversazione – Convincere, Difficoltà 2
+Dei nuovi «amici» gli hanno fatto uno scherzo durante un addio al celibato. Ora è bloccato in città, lontano chilometri dal suo hotel, senza portafogli e con un solo numero di telefono che si è rivelato essere falso. Matt ha un disperato bisogno di aiuto.
+Nutrirsi – Convincere, Difficoltà 2
+
+
+##### Jason [spc] Le Strade
+
+Risonanza: Sanguigna
+La prima cosa per cui lo notate è il potente odore di detergente sulle sue mani. Si è lavato con attenzione e potete solo immaginare quale aroma stia cercando di nascondere.
+Iniziare una conversazione – Convincere, Difficoltà 2
+Jason ha appena finito il suo turno all’ospedale dopo una dura giornata. È stato in chirurgia per quattordici ore di fila e sta solo facendo una passeggiata per schiarirsi la testa. Almeno oggi ha aiutato a salvare una vita.
+Nutrirsi – Convincere, Difficoltà 2
+
+
+##### Mara [spc] Le Strade
+
+Risonanza: Collerica
+Sta urlando con tutta la voce che ha nei polmoni contro chiunque la ascolti. Sventola il suo testo sacro come una spada di giustizia. È in piedi in mezzo alla strada, arringando una folla immaginaria.
+Ascoltarla – Spendere 1 Volontà
+«La fine è vicina! Le nostre anime sono di proprietà delle corporazioni! Le foreste bruciano perché nessuno pensa ai bambini! Distruggete il vostro telefono! Bruciate il vostro denaro! Conosco la verità nascosta su tutte le cose del mondo!»
+Nutrirsi – Intimidire, Difficoltà 2
+
+
+##### Juan [spc] Le Strade
+
+Risonanza: Flemmatica
+Fa roteare il cartello della stazione di servizio con classe e dignità. Il cartello va su, va giù, gira tutt’attorno al suo corpo… e poi cade. Sconfitto, assume un’espressione delusa e frustrata.
+Far roteare il segnale! – Destrezza + Atletica, Difficoltà 2
+Prendete il cartello di Juan e lo fate roteare per qualche minuto mentre si riposa, riconoscente. Nel suo paese era uno stimato scienziato, ma è dovuto emigrare. Per questo.
+Nutrirsi – Convincere, Difficoltà 2
+
+
+##### Keith [spc] Le Strade
+
+Risonanza: Melanconica
+Seduto a una fermata del bus, tremando per il freddo, il giovane sembra triste e amareggiato.
+Iniziare una conversazione – Convincere, Difficoltà 2
+Keith è scappato di casa per un capriccio e ha vissuto abbastanza sulla strada da imparare la lezione. Era arrabbiato con i suoi genitori per avergli comprato la console sbagliata. Ora capisce che lo amano, non importa che abbia lasciato il college.
+Nutrirsi – Intimidire, Difficoltà 2
+
+
+##### Eve [spc] Le Strade
+
+Risonanza: Collerica
+Sembra ansiosa di attaccare bottone con voi. Forse troppo ansiosa. Vi offre droga, armi e ogni genere di bene illegale. Ma sembra molto nervosa a proposito.
+Capire cosa succede – Intimidire, Difficoltà 2
+Eve scoppia a piangere. Questa aspirante giustiziera non ha droghe, armi o niente di remotamente illegale. Vuole identificare criminali e denunciarli. Non ha un piano chiaro e la sua unica risorsa è uno spray al peperoncino.
+Nutrirsi – Convincere, Difficoltà 2
+
+
+##### Chuck [spc] Le Strade
+
+Risonanza: Sanguigna
+Mentre balla ubriaco per la strada, quest’uomo sembra la persona più felice della terra. Vi abbraccia e vi salta attorno, contenendo a malapena la gioia.
+Nutrirsi – Convincere, Difficoltà 2
+Potete approfittare della situazione e cominciare a nutrirvi. Proprio dietro a lui vedete un grosso manifesto pubblicitario per un nuovo spettacolo televisivo molto alla moda. Il suo volto sul poster vi fa capire che state bevendo da qualcuno che è destinato a diventare una star.
+
+
+##### Qualcuno dal vostro passato [spc] Le Strade
+
+Risonanza: Sanguigna
+Riconosce uno di voi. Comincia a fare riferimento a qualcosa che entrambi avete fatto all’epoca. Ora capisci chi è: quello che dice è vero, anche se vagamente abbellito. Chi è questa persona? Cos’avete fatto assieme? Perché hai deciso di non vederla più?
+Liberarsene – Intimidire, Difficoltà 3
+Nutrirsi – Convincere, Difficoltà 1 (chi conosce il personaggio) o Intimidire, Difficoltà 2
+
+
+##### Kerry Aldano [spc] Inquisitore esperto
+
+Attacco: 7 (Mitra, danno +4)Difficoltà a Tiro Singolo: 3Risonanza: Flemmatica
+Kerry è l’uomo squadra definitivo e un leader naturale. Si è addestrato per tutta la vita ed è il migliore in quello che fa. Il suo obiettivo principale è fare in modo che stanotte la squadra torni a casa, arrivando nel frattempo a più corpi neutri possibile.
+«Non devono passare!»
+ * weapon: Mitra mod  liv  costo 
+
+##### Jules Walker [spc] Inquisitore esperto
+
+Attacco: 8* (Paletto, danno +0 e impalettamento)Difficoltà a Tiro Singolo: 4Risonanza: Flemmatica
+La famiglia di Jules cacciava Vampiri quando la Seconda Inquisizione non era ancora iniziata. Nessuno sa molto di lei, solo che guida la carica con orgoglio ed esperienza, infliggendo colpi mortali a qualunque mostro trovi sulla sua strada.
+«…»
+ * weapon: Paletto mod  liv  costo 
+
+##### Leah Nguyen [spc] Inquisitore
+
+Attacco: 6 (Fucile d’Assalto, danno +4)Difficoltà a Tiro Singolo: 3Risonanza: Sanguigna
+Neanche due periodi di ferma e un congedo onorevole hanno preparato Leah alle tenebre che avrebbe trovato tornando a casa. Essere reclutata dall’Inquisitore Kerry Aldano l’ha salvata dal perdere la testa.
+«Mantenete la formazione!»
+ * weapon: Fucile d’Assalto mod  liv  costo 
+
+##### Pat Gorriti [spc] Inquisitore
+
+Attacco: 5 (Pistola, danno +2)Difficoltà a Tiro Singolo: 3Risonanza: Melanconica
+Pat ha sempre desiderato essere un Agente di Polizia e la sua reputazione era impeccabile. Il suo Capitano gli ha chiesto di unirsi a lei per una speciale missione notturna. Adesso è inorridito e preferirebbe non essere qui, ma vergogna e fedeltà lo forzano a rimanere.
+«Vi sto coprendo.»
+ * weapon: Pistola mod  liv  costo 
+
+##### Monroe Davidson [spc] Inquisitore
+
+Attacco: 6 (Pistola, danno +2)Difficoltà a Tiro Singolo: 3Risonanza: Sanguigna
+L’Agente dell’FBI Monroe Davidson è membro degli Affari Speciali da anni e molti suoi colleghi la considerano un’allucinata. Il suo desiderio di provare che i vampiri esistono contrasta le sue direttive permanenti. Forse questa è la notte buona.
+«Ho già visto una cosa simile. Fate attenzione, squadra!»
+ * weapon: Pistola mod  liv  costo 
+
+##### Ari Fleiszman [spc] Inquisitore
+
+Attacco: 6 (Revolver, danno +2)Difficoltà a Tiro Singolo: 3Risonanza: Collerica
+Ari è una Detective della Polizia di lungo corso, a cui i superiori hanno chiesto per anni di coprire omicidi misteriosi. Ora le stanno permettendo di fare ciò che è giusto. Non deluderà tutte quelle vittime.
+«Ne vedo uno laggiù!»
+ * weapon: Revolver mod  liv  costo 
+
+##### Rudy Caballero [spc] Inquisitore
+
+Attacco: 6 (Shotgun, danno +3)Difficoltà a Tiro Singolo: 3Risonanza: Collerica
+Rudy è un Ufficiale della SWAT. La morte di suo marito per mano di vampiri lo ha reso un cacciatore irriducibile. Lo sta facendo soprattutto per lasciare ai suoi due figli un mondo migliore.
+«Nessuno di loro deve andarsene vivo!»
+ * weapon: Shotgun mod  liv  costo 
+
+##### Toby Nicholson [spc] Recluta
+
+Attacco: 5 (Pistola, danno +2)Difficoltà a Tiro Singolo: 2Risonanza: Collerica
+Toby è nella Polizia da poco ma, avendo visto i suoi genitori morire per mano di un mostro, i vampiri non sono una novità per lui. La sua sete di vendetta è pari al desiderio di aiutare i bambini in difficoltà.
+«Non credete alle loro bugie! Sparategli!»
+ * weapon: Pistola mod  liv  costo 
+
+##### Padre Avery [spc] Recluta
+
+Attacco: 4 (Shotgun, danno +3)Difficoltà a Tiro Singolo: 2Risonanza: Melanconica
+La missione di Avery era togliere i giovani dalla strada, prima di assistere con i propri occhi alla crudeltà dei vampiri. In poco tempo è diventato uno dei principali reclutatori della Seconda Inquisizione in città. È preoccupato per la sicurezza dei suoi colleghi.
+«Torna all’inferno, abominio!»
+ * weapon: Shotgun mod  liv  costo 
+
+##### Gabriella Osorio [spc] Recluta
+
+Attacco: 5 (Coltello, danno +1)Difficoltà a Tiro Singolo: 2Risonanza: Sanguigna
+Dopo una vita intera dentro e fuori di prigione, Gabriella ha trovato la sua strada grazie alla saggezza di Padre Avery: distruggere il male che striscia nella notte. Quello di stasera è il suo battesimo del fuoco, ma non riesce a smettere di pensare alla madre malata che l’aspetta a casa.
+«Non fallirò. Lo prometto.»
+ * weapon: Coltello mod  liv  costo 
