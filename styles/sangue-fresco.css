@@ -1,0 +1,12 @@
+.sf-leggi,
+.sf-regola {
+  margin: 0.75em 0;
+  padding: 0.5em 1em;
+  border-left: 4px solid #8b0000;
+}
+.sf-leggi { font-style: italic; background: rgb(139 0 0 / 10%); }
+.sf-regola { border-left-color: #777; background: rgb(127 127 127 / 14%); }
+.sf-regola > :first-child { margin-top: 0; }
+img.sf-dado { width: 1.4em; height: 1.4em; border: 0; vertical-align: middle; background: #222; border-radius: 3px; }
+img.sf-dado.fame { background: #8b0000; }
+.sf-basso { color: #c22; font-weight: bold; }

@@ -1,0 +1,23 @@
+{
+  "id": "sangue-fresco-v5-it",
+  "title": "Sangue Fresco: Starter Set di Vampiri V5 (italiano)",
+  "description": "<p>L'avventura introduttiva di Vampiri: la Masquerade, quinta edizione: guida alla storia, regole, sette personaggi pregenerati, vittime e Inquisitori con le loro tabelle. Per uso personale.</p>",
+  "version": "1.0.0",
+  "compatibility": { "minimum": "14", "verified": "14.370" },
+  "relationships": {
+    "systems": [
+      { "id": "wod5e", "type": "system", "compatibility": { "minimum": "5.3.29", "verified": "5.3.29" } }
+    ]
+  },
+  "styles": ["styles/sangue-fresco.css"],
+  "packs": [
+    {
+      "name": "avventura",
+      "label": "Sangue Fresco",
+      "path": "packs/avventura",
+      "type": "Adventure",
+      "system": "wod5e",
+      "ownership": { "PLAYER": "NONE", "ASSISTANT": "OWNER" }
+    }
+  ]
+}
