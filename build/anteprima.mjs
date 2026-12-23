@@ -1,0 +1,5 @@
+import fs from "node:fs"; const a=JSON.parse(fs.readFileSync(import.meta.dirname+"/avventura.json"));
+const t=h=>h.replace(/<h(\d)>/g,"\n\n[H$1] ").replace(/<blockquote[^>]*>/g,"\n>>LEGGI ").replace(/<\/blockquote>/g,"<<").replace(/<section[^>]*>/g,"\n[[BOX ").replace(/<\/section>/g,"]]").replace(/<li>/g,"\n- ").replace(/<p>/g,"\n").replace(/<img[^>]*title="([^"]+)">/g,"<$1>").replace(/@UUID\[[^\]]+\]\{([^}]+)\}/g,"→$1").replace(/<\/?(em|strong|p|ul|li|h\d|table|thead|tbody|tr|th|td|span|br)[^>]*>/g,"");
+let o=""; for(const j of a.journal)for(const p of j.pages)o+=`\n\n##### ${j.name} / ${p.name}\n${t(p.text.content)}`;
+let s="";for(const x of a.actors)s+=`\n\n##### ${x.name} [${x.type}] ${x.system.headers.concept??""}\n${t((x.system.genericNotes??"")+(x.system.biography??"")+(x.system.privatenotes??""))}\n${x.items.map(i=>` * ${i.type}: ${i.name} mod ${i.system.modifier??""} liv ${i.system.level??""} costo ${i.system.cost??""}`).join("\n")}`;
+fs.writeFileSync(import.meta.dirname+"/diari.txt",o);fs.writeFileSync(import.meta.dirname+"/schede.txt",s);

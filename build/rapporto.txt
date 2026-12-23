@@ -1,0 +1,61 @@
+RIGHE NON IMPORTATE
+25: violenza, disperazione e sfruttamento.
+79: **SANGUE FRESCO GUIDA ALLA STORIA**
+83: **1**
+133: **UNA NOTA SULLA STAMPA: è esplicitamente consentito stampare per uso personale qualunque 
+593: **_Tipiche Convinzioni sui “Vampiri”: Paletti, Crocifissi, Aglio, Entrare Senza Invito, Sp
+717: **GUIDA ALLA STORIA**
+905: **GUIDA ALLA STORIA**
+1421: Chris Birch - DIRETTORE EDITORIALE | Rita Birch - DIRETTORE DELLE OPERAZIONI Cameron Dicks
+1423: Peter Grochulski - MANAGEMENT DI PRODUZIONE | Steve Daldry - PIANIFICAZIONE & PRODUZIONE V
+1425: Cole Leadon - ASSISTENTE DIREZIONE VENDITE | Lloyd Gyan, Shaun Hockings - SUPPORTO ALLA CO
+1427: SCRITTO DA - Juan Echenique, Rachel E. Judd, Khaldoun Khelil, Saskia Liddick e Matt Timm
+1429: REVISIONE - Juan Echenique e Matt Timm
+1431: CONSULENZA CREATIVA - Jason Enos
+1433: CORREZIONE DI BOZZE - Felipe Real
+1435: PLAYTEST INTERNO
+1437: Jason Enos, Jono Green, Ethan Heywood, Aled Lawlor, Giles Nevill, Charlie Perkins, Alina P
+1439: GESTIONE DELLA LINEA VAMPIRI: LA MASQUERADE
+1441: Matt Timm
+1443: _Grazie a tutti i nostri playtester!_
+1445: **VAMPIRI: LA MASQUERADE QUINTA EDIZIONE**
+1447: Martin Ericsson, Karim Muammar, Kenneth Hite - SVILUPPO CREATIVO Mary Lee, Tomas Arfert - 
+1449: **G E S T I O N E D E L M A R C H I O E D I Z I O N E I TA L I A N A M O N D O D I T E N E
+1451: DIRETTORE DEL MARCHIO - Sean Greaney DIRETTORE CREATIVO DEL MARCHIO - Justin Achilli DIRET
+1453: IMPAGINAZIONE - Davide Ruini
+1455: CACCIATORI DI ERRORI - Nicola Degobbis, Marco Munari, Alberto Orlandini, Fabio Passamonti,
+1459: RESPONSABILE SVILUPPO - Dhaunae De Vir
+1467: **visita www.paradoxinteractive.com, www.worldofdarkness.com e www.needgames.it**
+1469: **ISBN 978-88-31334-68-6**
+1479: **1**
+1597: **SANGUE FRESCO**
+1647: - _–_ **_Dado Normale._** _Rappresenta un successo_
+1649: - _eccezionale. Quando si conta il numero di successi, ogni due contano come 4 successi, i
+1651: - _–_ **_Dadi Fame._** _Funziona allo stesso modo_
+1653: - _dei , con un’importante differenza. Nelle circostanze in cui abbiamo un paio di o un e 
+1655: - _–_ **_Dadi Fame._** _È il contrario di un . Ogni_
+1657: - _volta che appare questo simbolo quando il totale tirato non è un successo, e appare que
+1711: **GUIDA DI CONSULTAZIONE**
+1917: **TABELLA: PERSONAGGI E AZIONI**
+
+RISERVE CHE NON COINCIDONO CON ATTRIBUTO + ABILITÀ
+Alex, Convincere: 8 = Carisma + Convincere +1
+Alex, Intuito: 6 = Intelligenza + Intuito +1
+Alex, Caccia Veloce: 4 = Persuasione + Convincere -2
+Blake, Convincere: 9 = Carisma + Convincere +2
+Blake, Intimidire: 6 = Carisma + Intimidire +2
+Blake, Caccia Veloce: 9 = Persuasione + Convincere +3
+Jay, Investigare: 9 = Intelligenza + Investigare +2
+Jay, Intuito: 9 = Intelligenza + Intuito +3
+Jay, Caccia Veloce: 4 = Persuasione + Convincere +1
+Marsh, Intimidire: 5 = Persuasione + Intimidire +1
+Marsh, Investigare: 5 = Intelligenza + Investigare -1
+Marsh, Intuito: 4 = Intelligenza + Intuito -1
+Marsh, Caccia Veloce: 5 = Forza + Rissa -3
+Marsh, Restare nascosto (contro Auspex): 6 = Prontezza + Oscurazione +2
+Rain, Scassinare: 8 = Destrezza + Criminalità +3
+Rain, Movimento Silenzioso: 6 = Destrezza + Furtività +1
+Sam, Investigare: 9 = Intelligenza + Investigare +1
+Sam, Attacco (pistola, +2 danni): 5 = Autocontrollo + Armi da Fuoco -1
+Sam, Caccia Veloce: 7 = Persuasione + Convincere +3
+Terry, Convincere: 7 = Carisma + Convincere +2
